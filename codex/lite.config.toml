@@ -1,6 +1,7 @@
 personality = "pragmatic"
-model = "gpt-6.2-sol"
-model_reasoning_effort = "xhigh"
+model = "gpt-6-luna"
+model_reasoning_effort = "low"
+plan_mode_reasoning_effort = "medium"
 service_tier = "default"
 
 [features]
@@ -12,5 +13,5 @@ tui_workspace = false
 [memories]
 consolidation_model = "gpt-6.2-sol"
 use_memories = true
-generate_memories = true
+generate_memories = false
 disable_on_external_context = true

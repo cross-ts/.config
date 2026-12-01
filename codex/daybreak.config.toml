@@ -1,0 +1,18 @@
+personality = "pragmatic"
+model = "gpt-6-sol"
+model_reasoning_effort = "medium"
+plan_mode_reasoning_effort = "xhigh"
+service_tier = "default"
+daybreak = true
+
+[features]
+daemon_auto_start = false
+fast_mode = false
+memories = true
+tui_workspace = false
+
+[memories]
+consolidation_model = "gpt-6.2-sol"
+use_memories = true
+generate_memories = false
+disable_on_external_context = true
