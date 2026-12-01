@@ -4,11 +4,13 @@ model_reasoning_effort = "medium"
 service_tier = "default"
 
 [features]
-memories = true
-fast_mode = false
 daemon_auto_start = false
+fast_mode = false
+memories = true
+tui_workspace = false
 
 [memories]
+consolidation_model = "gpt-6.2-sol"
 use_memories = true
 generate_memories = false
 disable_on_external_context = true
