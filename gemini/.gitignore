@@ -1,0 +1,6 @@
+*
+!.gitignore
+
+!config
+!config/config.json
+!config/mcp_config.json
