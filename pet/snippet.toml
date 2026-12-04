@@ -7,7 +7,7 @@ command = "codex --no-daemon --profile $(print -l ${CODEX_HOME}/*.config.toml(:t
 
 [[snippets]]
 tag = ["claude"]
-command = "claude --model sonnet --advisor opus"
+command = "p=$(print -l ${CLAUDE_CONFIG_DIR}/settings/*.json(:t:r) | fzf --ansi --height 40% --preview 'cat ${CLAUDE_CONFIG_DIR}/settings/{}.json') && claude --settings ${CLAUDE_CONFIG_DIR}/settings/${p}.json --effort $(jq -r .effortLevel ${CLAUDE_CONFIG_DIR}/settings/${p}.json)"
 
 ###################
 # Version Manager #
