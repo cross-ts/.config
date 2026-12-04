@@ -13,6 +13,7 @@ tap 'voicevox/voicevox'
 ########
 cask 'font-Hack-nerd-font'
 cask 'font-moralerspace'
+cask 'font-symbols-only-nerd-font'
 
 ############
 # AI Tools #
