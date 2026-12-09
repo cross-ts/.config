@@ -1,0 +1,6 @@
+{
+  "model": "auto",
+  "defaultMode": "autopilot",
+  "continueOnAutoMode": true,
+  "defaultPermissionMode": "assisted"
+}
