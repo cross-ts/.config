@@ -1,6 +1,6 @@
 [bootstrap.services.voicevox]
 scope = "user"
-command = "/Applications/VOICEVOX.app/Contents/Resources/vv-engine/run --host 127.0.0.1 --port 50021"
+command = "/Applications/VOICEVOX.app/Contents/Resources/vv-engine/run"
 working_directory = "/Applications/VOICEVOX.app/Contents/Resources/vv-engine"
 enabled = true
 state = "running"
