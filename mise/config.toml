@@ -69,8 +69,9 @@ uv = "latest"
 "pipx:nginx-language-server" = "latest"
 "pipx:python-lsp-server" = "latest"
 "http:terraform-ls" = {
-  version = "0.38.3",
-  url = "https://releases.hashicorp.com/terraform-ls/{{version}}/terraform-ls_{{version}}_{{ exec(command='uname -s') | lower }}_{{ exec(command='uname -m') }}.zip",
+  version = "0.39.1",
+  url = 'https://releases.hashicorp.com/terraform-ls/{{ version }}/terraform-ls_{{ version }}_{{ os(macos="darwin") }}_{{ arch(x64="amd64") }}.zip',
+  checksum_url = "https://releases.hashicorp.com/terraform-ls/{{ version }}/terraform-ls_{{ version }}_SHA256SUMS",
   version_list_url = "https://api.github.com/repos/hashicorp/terraform-ls/releases",
 }
 
