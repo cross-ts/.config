@@ -7,7 +7,6 @@ abbr "git cof"="git branch | grep -v \* | fzf --ansi --height 20% | xargs git sw
 abbr "git p"="git push"
 abbr "git swf"="git branch | grep -v \* | fzf --ansi --height 20% | xargs git switch"
 abbr "ll"="eza -lah"
-abbr "make"="gmake"
 abbr "pull"="git pull"
 abbr "push"="git push"
 abbr "tmux a"="tmux attach -t"
