@@ -32,7 +32,7 @@ perl = "5.44.0"
 php = "8.6.0"
 python = { version = "3.15.2", postinstall = "$MISE_TOOL_INSTALL_PATH/bin/python -m pip install pyyaml" }
 ruby = "4.0.10"
-node = "26.14.0"
+node = "26.15.0"
 rust = "1.100.1"
 
 # Package Managers
@@ -44,6 +44,7 @@ uv = "latest"
 # CLI Tools
 "npm:aws-cdk" = "latest"
 "npm:ccusage" = "latest"
+"npm:@openai/codex-security" = "latest"
 "npm:difit" = "latest"
 "npm:npm-check-updates" = "latest"
 "npm:@playwright/cli" = "latest"
