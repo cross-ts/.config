@@ -3,12 +3,17 @@
 # Variables
 DOTFILES_DIR := $(shell pwd)
 HOME_DIR     := $(HOME)
+OS           := $(shell uname -s)
 
 LEGACY_DIRS  := gemini
 
+.PHONY: PROFILE_$(OS)
+PROFILE_Darwin: macos/defaults.mobileconfig
+	@open macos/defaults.mobileconfig
+
 ## install: Create symbolic links for legacy tools and .zshenv
 .PHONY: install
-install:
+install: PROFILE_$(OS)
 	@echo "🚀 Creating symbolic links..."
 	@$(foreach dir, $(LEGACY_DIRS), \
 		ln -sfn $(DOTFILES_DIR)/$(dir) $(HOME_DIR)/.$(dir); \
