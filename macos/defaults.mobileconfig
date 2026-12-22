@@ -37,9 +37,9 @@
 								<key>AppleInterfaceStyle</key>
 								<string>Dark</string>
 								<key>InitialKeyRepeat</key>
-								<real>10.0</real>
+								<real>15.0</real>
 								<key>KeyRepeat</key>
-								<real>1.0</real>
+								<real>2.0</real>
 								<key>NSAutomaticSpellingCorrectionEnabled</key>
 								<false/>
 								<key>WebAutomaticSpellingCorrectionEnabled</key>
