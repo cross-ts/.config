@@ -10,10 +10,6 @@ fi
 # Load Core modules
 autoload -Uz compinit ${ZDOTDIR}/functions/*
 
-for file in ${ZDOTDIR}/modules/*.zsh; do
-    [[ -f "$file" ]] && source "$file"
-done
-
 # Z shell options
 setopt share_history
 setopt hist_ignore_all_dups
@@ -34,25 +30,12 @@ bindkey -e
   return 1
 }
 
-brew require nvim neovim || return 1
 export EDITOR="nvim"
 
-# Depends on: sheldon
-brew require sheldon || return 1
-SHELDON_CACHE="${ZCACHEDIR}/sheldon.cache"
-if [[ ! -f "${SHELDON_CACHE}" || "${XDG_CONFIG_HOME}/sheldon/plugins.toml" -nt "${SHELDON_CACHE}" ]]; then
-  sheldon source > "${SHELDON_CACHE}"
-  log.info "Cache created ${SHELDON_CACHE}"
-fi
-if [[ ! -f "${SHELDON_CACHE}.zwc" || "${SHELDON_CACHE}" -nt "${SHELDON_CACHE}.zwc" ]]; then
-  zcompile "${SHELDON_CACHE}"
-  log.info "Recompiled ${SHELDON_CACHE}"
-fi
+for file in ${ZDOTDIR}/modules/*.zsh; do
+  source "$file"
+done
 
-source "${SHELDON_CACHE}"
-unset SHELDON_CACHE
-
-brew require starship || return 1
 STARSHIP_CACHE="${ZCACHEDIR}/starship.zsh"
 if [[ ! -f "${STARSHIP_CACHE}" || "${XDG_CONFIG_HOME}/starship.toml" -nt "${STARSHIP_CACHE}" ]]; then
   starship init zsh > "${STARSHIP_CACHE}"

@@ -25,8 +25,8 @@ tag = ["mise", "update"]
 command = "mise up --bump"
 
 [[snippets]]
-tag = ["sheldon", "update"]
-command = "sheldon lock --update"
+tag = ["mise", "zsh", "update"]
+command = "mise bootstrap repos update"
 
 [[snippets]]
 tag = ["neovim", "update"]

@@ -1,3 +1,9 @@
+[env]
+PHP_CONFIGURE_OPTIONS = "--with-openssl={{ system_brew_prefix }}/opt/openssl@3 --with-iconv={{ system_brew_prefix }}/opt/libiconv --with-readline={{ system_brew_prefix }}/opt/readline"
+
+[bootstrap.hooks]
+pre-packages = 'brew bundle --no-upgrade --file="$HOME/.config/homebrew/Brewfile"'
+
 [bootstrap.services.voicevox]
 scope = "user"
 command = "/Applications/VOICEVOX.app/Contents/Resources/vv-engine/run"
@@ -5,3 +11,6 @@ working_directory = "/Applications/VOICEVOX.app/Contents/Resources/vv-engine"
 enabled = true
 state = "running"
 restart = "on-failure"
+
+[tasks."macos:profile"]
+run = 'open "$HOME/.config/macos/defaults.mobileconfig"'

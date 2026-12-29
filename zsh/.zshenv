@@ -41,7 +41,6 @@ export HOMEBREW_BUNDLE_FILE_GLOBAL="${XDG_CONFIG_HOME}/homebrew/Brewfile"
 
 # mise
 export MISE_DATA_DIR="${XDG_DATA_HOME}/mise"
-export PHP_CONFIGURE_OPTIONS="--with-openssl=${HOMEBREW_PREFIX}/opt/openssl@3 --with-iconv=${HOMEBREW_PREFIX}/opt/libiconv --with-readline=${HOMEBREW_PREFIX}/opt/readline"
 
 # Docker Compose
 export COMPOSE_BAKE=true

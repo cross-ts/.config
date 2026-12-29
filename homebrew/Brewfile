@@ -55,7 +55,6 @@ brew 'starship'
 
 # Dependency Manager
 brew 'mise'
-brew 'sheldon'
 
 # Editor
 cask 'obsidian'

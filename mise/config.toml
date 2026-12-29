@@ -20,6 +20,20 @@ uvx = true
 [settings.github]
 credential_command = "gh auth token"
 
+[dotfiles]
+"~/.zshenv" = { source = "../zsh/.zshenv" }
+"~/.gemini" = { source = "../gemini" }
+
+[bootstrap.directories]
+"~/repos" = {}
+
+[bootstrap.repos]
+"~/.local/share/zsh/plugins/zsh-defer" = { url = "https://github.com/romkatv/zsh-defer.git" }
+"~/.local/share/zsh/plugins/zsh-abbr" = { url = "https://github.com/olets/zsh-abbr.git" }
+"~/.local/share/zsh/plugins/zsh-autosuggestions" = { url = "https://github.com/zsh-users/zsh-autosuggestions.git" }
+"~/.local/share/zsh/plugins/zsh-completions" = { url = "https://github.com/zsh-users/zsh-completions.git" }
+"~/.local/share/zsh/plugins/zsh-syntax-highlighting" = { url = "https://github.com/zsh-users/zsh-syntax-highlighting.git" }
+
 #########
 # Tools #
 #########
