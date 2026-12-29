@@ -1,7 +1,7 @@
 #!/usr/bin/env zsh
 
 ZSH_PLUGIN_DIR="${XDG_DATA_HOME}/zsh/plugins"
-export ABBR_AUTO_LOAD=1
+export ABBR_AUTOLOAD=1
 export FZF_DEFAULT_COMMAND='rg --hidden --no-ignore --files'
 
 fpath=("${ZSH_PLUGIN_DIR}/zsh-completions/src" $fpath)

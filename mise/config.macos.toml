@@ -1,5 +1,5 @@
 [bootstrap.hooks]
-pre-packages = 'brew bundle --no-upgrade --file="$HOME/.config/homebrew/Brewfile"'
+pre-packages = 'brew bundle --no-upgrade --file="{{ xdg_config_home }}/homebrew/Brewfile"'
 
 [bootstrap.services.voicevox]
 scope = "user"
@@ -10,4 +10,4 @@ state = "running"
 restart = "on-failure"
 
 [tasks."macos:profile"]
-run = 'open "$HOME/.config/macos/defaults.mobileconfig"'
+run = 'open "{{ xdg_config_home }}/macos/defaults.mobileconfig"'

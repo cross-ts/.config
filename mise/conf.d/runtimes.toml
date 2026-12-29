@@ -3,17 +3,47 @@
 #:tombi schema.strict = true
 
 [tools]
-go = "1.27.5"
-lua = "5.4.8"
-perl = "5.44.0"
-php = { version = "8.6.1", install_env = { PHP_CONFIGURE_OPTIONS = "", PHP_EXTRA_CONFIGURE_OPTIONS = "--with-openssl" } }
-python = "3.15.3"
-ruby = "4.0.10"
-node = "26.15.1"
-rust = "1.100.1"
 
-# Package Managers
-pnpm = "latest"
-uv = "latest"
+#######
+# PHP #
+#######
+php = { version = "8.6.1", install_env = { PHP_CONFIGURE_OPTIONS = "", PHP_EXTRA_CONFIGURE_OPTIONS = "--with-openssl" } }
 "github:composer/composer" = { version = "latest", asset_pattern = "composer.phar", bin = "composer" }
 "github:php/pie" = { version = "latest", asset_pattern = "pie.phar", bin = "pie" }
+
+######
+# Go #
+######
+go = "1.27.5"
+
+########
+# Ruby #
+########
+ruby = "4.0.10"
+
+##########
+# Python #
+##########
+python = "3.15.3"
+uv = "latest"
+
+###########
+# Node.js #
+###########
+node = "26.15.1"
+pnpm = "latest"
+
+#######
+# Lua #
+#######
+lua = "5.4.8"
+
+########
+# Perl #
+########
+perl = "5.44.0"
+
+########
+# Rust #
+########
+rust = "1.100.1"

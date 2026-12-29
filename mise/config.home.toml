@@ -1,2 +1,2 @@
 [bootstrap.hooks]
-pre-packages = 'brew bundle --no-upgrade --file="$HOME/.config/homebrew/Brewfile.home"'
+pre-packages = 'brew bundle --no-upgrade --file="{{ xdg_config_home }}/homebrew/Brewfile.home"'
