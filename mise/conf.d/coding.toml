@@ -4,29 +4,10 @@
 
 [tools]
 
-# Language Servers
-"gem:ruby-lsp" = "latest"
-"github:LuaLS/lua-language-server" = "3.19.2"
-"go:github.com/docker/docker-language-server/cmd/docker-language-server" = "latest"
-"npm:bash-language-server" = "latest"
+#######
+# PHP #
+#######
 "npm:intelephense" = "latest"
-"go:golang.org/x/tools/gopls" = "latest"
-"npm:tombi" = "latest"
-"npm:typescript" = "latest"
-"npm:vscode-langservers-extracted" = "latest"
-"npm:yaml-language-server" = {
-  version = "latest",
-  pnpm_args = "--config.node-linker=hoisted",
-}
-"npm:@actions/languageserver" = "latest"
-"npm:@ansible/ansible-language-server" = "latest"
-"npm:@github/copilot-language-server" = "latest"
-"pipx:python-lsp-server" = "latest"
-"http:terraform-ls" = { version = "0.34.2", url = 'https://releases.hashicorp.com/terraform-ls/{{ version }}/terraform-ls_{{ version }}_{{ os(macos="darwin") }}_{{ arch(x64="amd64") }}.zip', checksum_url = "https://releases.hashicorp.com/terraform-ls/{{ version }}/terraform-ls_{{ version }}_SHA256SUMS", version_list_url = "https://api.github.com/repos/hashicorp/terraform-ls/releases" }
-
-# Linters
-"github:checkmake/checkmake" = "latest"
-"github:hadolint/hadolint" = "latest"
 "github:phpstan/phpstan" = {
   version = "latest",
   asset_pattern = "phpstan.phar",
@@ -37,15 +18,105 @@
   asset_pattern = "phpcs.phar",
   bin = "phpcs",
 }
-"github:kjanat/actionlint" = "latest"
-"npm:markdownlint-cli2" = "latest"
-"npm:@quobix/vacuum" = "latest"
-"pipx:ansible-lint" = "latest"
+
+######
+# Go #
+######
+"go:golang.org/x/tools/gopls" = "latest"
+
+########
+# Ruby #
+########
+"gem:ruby-lsp" = "latest"
+
+##########
+# Python #
+##########
+"pipx:python-lsp-server" = "latest"
 "pipx:mypy" = "latest"
+"pipx:isort" = "latest"
+
+###########
+# Node.js #
+###########
+"npm:typescript" = "latest"
+
+#######
+# Lua #
+#######
+"github:LuaLS/lua-language-server" = "3.19.4"
+"cargo:stylua" = "latest"
+
+#########
+# Shell #
+#########
+"npm:bash-language-server" = "latest"
+"cargo:shellharden" = "latest"
+
+########
+# JSON #
+########
+"npm:vscode-langservers-extracted" = "latest"
+
+########
+# YAML #
+########
+"npm:yaml-language-server" = {
+  version = "latest",
+  pnpm_args = "--config.node-linker=hoisted",
+}
 "pipx:yamllint" = "latest"
+
+########
+# TOML #
+########
+"npm:tombi" = "latest"
+
+###########
+# OpenAPI #
+###########
+"npm:@quobix/vacuum" = "latest"
+
+##########
+# Docker #
+##########
+"go:github.com/docker/docker-language-server/cmd/docker-language-server" = "latest"
+"github:hadolint/hadolint" = "latest"
+
+##################
+# GitHub Actions #
+##################
+"npm:@actions/languageserver" = "latest"
+"github:kjanat/actionlint" = "latest"
 "github:zizmorcore/zizmor" = "latest"
 
-# Formatters
-"cargo:shellharden" = "latest"
-"cargo:stylua" = "latest"
-"pipx:isort" = "latest"
+##################
+# GitHub Copilot #
+##################
+"npm:@github/copilot-language-server" = "latest"
+
+############
+# Markdown #
+############
+"npm:markdownlint-cli2" = "latest"
+
+###########
+# Ansible #
+###########
+"npm:@ansible/ansible-language-server" = "latest"
+"pipx:ansible-lint" = "latest"
+
+#############
+# Terraform #
+#############
+"http:terraform-ls" = {
+  version = "0.34.2",
+  url = 'https://releases.hashicorp.com/terraform-ls/{{ version }}/terraform-ls_{{ version }}_{{ os(macos="darwin") }}_{{ arch(x64="amd64") }}.zip',
+  checksum_url = "https://releases.hashicorp.com/terraform-ls/{{ version }}/terraform-ls_{{ version }}_SHA256SUMS",
+  version_list_url = "https://api.github.com/repos/hashicorp/terraform-ls/releases"
+}
+
+########
+# Make #
+########
+"github:checkmake/checkmake" = "latest"

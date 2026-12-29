@@ -3,7 +3,7 @@ revision = 5
 requires-python = ">=3.15"
 
 [options]
-exclude-newer = "2026-12-22T11:10:28.749413Z"
+exclude-newer = "2026-12-22T11:25:04.978808Z"
 
 [[package]]
 name = "global-packages"

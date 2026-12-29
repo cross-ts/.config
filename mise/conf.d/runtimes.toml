@@ -3,13 +3,13 @@
 #:tombi schema.strict = true
 
 [tools]
-go = "1.27.4"
+go = "1.27.5"
 lua = "5.4.8"
 perl = "5.44.0"
-php = "8.6.0"
-python = "3.15.2"
+php = { version = "8.6.1", install_env = { PHP_CONFIGURE_OPTIONS = "", PHP_EXTRA_CONFIGURE_OPTIONS = "--with-openssl" } }
+python = "3.15.3"
 ruby = "4.0.10"
-node = "26.15.0"
+node = "26.15.1"
 rust = "1.100.1"
 
 # Package Managers
