@@ -1,0 +1,36 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+#######
+# Tap #
+#######
+
+############
+# AI Tools #
+############
+# CLI
+cask 'antigravity-cli'
+
+# Apps
+cask 'antigravity'
+cask 'google-gemini'
+
+############
+# Browsers #
+############
+cask 'google-chrome'
+
+#######################
+# Communication Tools #
+#######################
+cask 'discord'
+cask 'slack'
+cask 'zoom'
+
+##############
+# Other Apps #
+##############
+cask '1password'
+cask '1password-cli'
+cask 'docker-desktop'
+cask 'steam'

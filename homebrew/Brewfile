@@ -19,7 +19,6 @@ cask 'font-symbols-only-nerd-font'
 # AI Tools #
 ############
 # CLI
-cask 'antigravity-cli'
 cask 'claude-code'
 cask 'codex'
 cask 'copilot-cli'
@@ -31,8 +30,6 @@ brew 'apm'
 brew 'dagu'
 
 # Apps
-cask 'antigravity'
-cask 'google-gemini'
 cask 'chatgpt'
 cask 'claude'
 
@@ -133,24 +130,7 @@ brew 'ansible'
 brew 'hashicorp/tap/terraform'
 brew 'alp'
 
-############
-# Browsers #
-############
-cask 'google-chrome'
-
-#######################
-# Communication Tools #
-#######################
-cask 'discord'
-cask 'slack'
-cask 'zoom'
-
 ##############
 # Other Apps #
 ##############
-cask '1password'
-cask '1password-cli'
-cask 'docker-desktop'
-cask 'steam'
-
 cask 'voicevox'

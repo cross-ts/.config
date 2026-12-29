@@ -1,0 +1,52 @@
+#:schema https://mise.jdx.dev/schema/mise.json
+#:tombi toml-version = "v1.1.0"
+#:tombi schema.strict = true
+
+[tools]
+
+# Language Servers
+"gem:ruby-lsp" = "latest"
+"github:LuaLS/lua-language-server" = "3.19.2"
+"go:github.com/docker/docker-language-server/cmd/docker-language-server" = "latest"
+"npm:bash-language-server" = "latest"
+"npm:intelephense" = "latest"
+"go:golang.org/x/tools/gopls" = "latest"
+"npm:tombi" = "latest"
+"npm:typescript" = "latest"
+"npm:vscode-langservers-extracted" = "latest"
+"npm:yaml-language-server" = {
+  version = "latest",
+  pnpm_args = "--config.node-linker=hoisted",
+}
+"npm:@actions/languageserver" = "latest"
+"npm:@ansible/ansible-language-server" = "latest"
+"npm:@github/copilot-language-server" = "latest"
+"pipx:nginx-language-server" = "latest"
+"pipx:python-lsp-server" = "latest"
+"http:terraform-ls" = { version = "0.34.2", url = 'https://releases.hashicorp.com/terraform-ls/{{ version }}/terraform-ls_{{ version }}_{{ os(macos="darwin") }}_{{ arch(x64="amd64") }}.zip', checksum_url = "https://releases.hashicorp.com/terraform-ls/{{ version }}/terraform-ls_{{ version }}_SHA256SUMS", version_list_url = "https://api.github.com/repos/hashicorp/terraform-ls/releases" }
+
+# Linters
+"github:checkmake/checkmake" = "latest"
+"github:hadolint/hadolint" = "latest"
+"github:phpstan/phpstan" = {
+  version = "latest",
+  asset_pattern = "phpstan.phar",
+  bin = "phpstan",
+}
+"github:squizlabs/PHP_CodeSniffer" = {
+  version = "latest",
+  asset_pattern = "phpcs.phar",
+  bin = "phpcs",
+}
+"github:kjanat/actionlint" = "latest"
+"npm:markdownlint-cli2" = "latest"
+"npm:@quobix/vacuum" = "latest"
+"pipx:ansible-lint" = "latest"
+"pipx:mypy" = "latest"
+"pipx:yamllint" = "latest"
+"github:zizmorcore/zizmor" = "latest"
+
+# Formatters
+"cargo:shellharden" = "latest"
+"cargo:stylua" = "latest"
+"pipx:isort" = "latest"
