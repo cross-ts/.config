@@ -3,6 +3,7 @@
     "hashicorp/tap/terraform"
   ],
   "trustedcasks": [
+    "hanasuke/moralerspace/font-moralerspace",
     "voicevox/voicevox/voicevox"
   ]
 }

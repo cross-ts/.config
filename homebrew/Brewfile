@@ -41,6 +41,7 @@ cask 'claude'
 ############
 # Emulator
 cask 'ghostty'
+cask 'rex-app'
 
 # Multiplexer
 brew 'tmux', args: ['HEAD']
