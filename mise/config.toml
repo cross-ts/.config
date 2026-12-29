@@ -26,3 +26,17 @@ credential_command = "gh auth token"
 
 [bootstrap.directories]
 "~/repos" = {}
+
+[tasks.bootstrap]
+dir = "{{ env.HOME }}/.config/mise/packages"
+shell = "bash -eo pipefail -c"
+run = 'uv export --frozen --no-emit-project | uv pip install --python "$(mise which python)" --require-hashes -r -'
+
+[tasks.upgrade]
+dir = "{{ env.HOME }}/.config/mise/packages"
+run = [
+  "mise upgrade --global --bump",
+  "mise lock --global",
+  "mise deps upgrade uv --minimum-release-age 7d",
+  "mise run bootstrap",
+]

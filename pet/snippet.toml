@@ -22,7 +22,7 @@ command = "brew bundle"
 
 [[snippets]]
 tag = ["mise", "update"]
-command = "mise up --bump"
+command = "mise run upgrade"
 
 [[snippets]]
 tag = ["mise", "zsh", "update"]
