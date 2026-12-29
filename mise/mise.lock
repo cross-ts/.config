@@ -302,15 +302,6 @@ backend = "pipx:mypy"
 specifiers = ["latest"]
 uv = { path = "locks/pipx-mypy/2.5.0", digest = "sha256:085532062d17effc9e68e6ba76d53e2889560ac8e7b2facd48814d8476d2c43b" }
 
-[[tools."pipx:nginx-language-server"]]
-version = "0.9.0"
-backend = "pipx:nginx-language-server"
-specifiers = ["latest"]
-uv = { path = "locks/pipx-nginx-language-server/0.9.0~3bf02014", digest = "sha256:fe3409b4c819b807fa0b0f73678f2d32fecbf0dce417f04b7eae226c76897ffc" }
-
-[tools."pipx:nginx-language-server".options]
-python = "3.13"
-
 [[tools."pipx:python-lsp-server"]]
 version = "1.15.0"
 backend = "pipx:python-lsp-server"
@@ -342,16 +333,6 @@ specifiers = ["3.15.2"]
 [tools.python."platforms.macos-arm64"]
 checksum = "sha256:ac90c9e182067ede2a0d1d7009002a10863d3c3ae2ed1a6bf89335c5b055455c"
 url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.15.2+20261201-aarch64-apple-darwin-install_only_stripped.tar.gz"
-provenance = "github-attestations"
-
-[[tools.python]]
-version = "3.13.18"
-backend = "core:python"
-specifiers = ["3.13"]
-
-[tools.python."platforms.macos-arm64"]
-checksum = "sha256:d48c41b0e03bb060c3a87e18b00e4b1947671fb0286fa6c9066e1637f40c82c8"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.13.18+20261215-aarch64-apple-darwin-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [[tools.ruby]]
