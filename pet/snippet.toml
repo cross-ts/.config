@@ -21,12 +21,8 @@ tag = ["homebrew", "update"]
 command = "brew bundle"
 
 [[snippets]]
-tag = ["mise", "update"]
-command = "mise run upgrade"
-
-[[snippets]]
 tag = ["mise", "zsh", "update"]
-command = "mise bootstrap repos update"
+command = "mise run upgrade"
 
 [[snippets]]
 tag = ["neovim", "update"]

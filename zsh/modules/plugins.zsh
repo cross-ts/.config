@@ -1,16 +1,16 @@
 #!/usr/bin/env zsh
 
-ZSH_PLUGIN_DIR="${XDG_DATA_HOME}/zsh/plugins"
+MISE_INSTALLS="${MISE_DATA_DIR}/installs"
 export ABBR_AUTOLOAD=1
 export FZF_DEFAULT_COMMAND='rg --hidden --no-ignore --files'
 
-fpath=("${ZSH_PLUGIN_DIR}/zsh-completions/src" $fpath)
+fpath=("${MISE_INSTALLS}/http-zsh-completions/global/src" $fpath)
 
-source "${ZSH_PLUGIN_DIR}/zsh-defer/zsh-defer.plugin.zsh" || return 1
+source "${MISE_INSTALLS}/http-zsh-defer/global/zsh-defer.plugin.zsh" || return 1
 zsh-defer compinit -C
 zsh-defer source "${HOMEBREW_PREFIX}/opt/fzf/shell/key-bindings.zsh"
-zsh-defer source "${ZSH_PLUGIN_DIR}/zsh-abbr/zsh-abbr.plugin.zsh"
-zsh-defer source "${ZSH_PLUGIN_DIR}/zsh-autosuggestions/zsh-autosuggestions.plugin.zsh"
+zsh-defer source "${MISE_INSTALLS}/github-olets-zsh-abbr/global/zsh-abbr.plugin.zsh"
+zsh-defer source "${MISE_INSTALLS}/http-zsh-autosuggestions/global/zsh-autosuggestions.plugin.zsh"
 
 zsh-defer source "${ZDOTDIR}/zle/_editor"
 zsh-defer source "${ZDOTDIR}/zle/_fzf_ghq_lookup"
@@ -26,4 +26,5 @@ typeset -gA ZSH_HIGHLIGHT_STYLES
 ZSH_HIGHLIGHT_STYLES[path]='none'
 ZSH_HIGHLIGHT_STYLES[alias]='fg=cyan,bold'
 ZSH_HIGHLIGHT_STYLES[arg0]='fg=cyan,bold'
-zsh-defer source "${ZSH_PLUGIN_DIR}/zsh-syntax-highlighting/zsh-syntax-highlighting.plugin.zsh"
+zsh-defer source "${MISE_INSTALLS}/http-zsh-syntax-highlighting/global/zsh-syntax-highlighting.plugin.zsh"
+unset MISE_INSTALLS

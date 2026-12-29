@@ -86,6 +86,20 @@ url = "https://github.com/kjanat/actionlint/releases/download/v1.17.1/actionlint
 url_api = "https://api.github.com/repos/kjanat/actionlint/releases/assets/727137994"
 provenance = "github-attestations"
 
+[[tools."github:olets/zsh-abbr"]]
+version = "6.5.2"
+backend = "github:olets/zsh-abbr"
+specifiers = ["latest"]
+
+[tools."github:olets/zsh-abbr".options]
+asset_pattern = "v*-2.tar.gz"
+
+[tools."github:olets/zsh-abbr"."platforms.macos-arm64"]
+checksum = "sha256:95e60a1e184e750a75891a2242c9b0937bfc1758051dec6f147fdc8e0b113c35"
+checksum_source = "mise-versions"
+url = "https://github.com/olets/zsh-abbr/releases/download/v6.5.2/v6.5.2-2.tar.gz"
+url_api = "https://api.github.com/repos/olets/zsh-abbr/releases/assets/797770171"
+
 [[tools."github:php/pie"]]
 version = "1.6.4"
 backend = "github:php/pie"
@@ -165,6 +179,54 @@ specifiers = ["0.34.2"]
 [tools."http:terraform-ls"."platforms.macos-arm64"]
 checksum = "sha256:7bea6396d109d0adf3bd7dd3e948038e410d6001f5a4d21b08d1c7a4aea5376c"
 url = "https://releases.hashicorp.com/terraform-ls/0.34.2/terraform-ls_0.34.2_darwin_arm64.zip"
+
+[[tools."http:zsh-autosuggestions"]]
+version = "0.7.1"
+backend = "http:zsh-autosuggestions"
+specifiers = ["latest"]
+
+[tools."http:zsh-autosuggestions".options]
+strip_components = "1"
+
+[tools."http:zsh-autosuggestions"."platforms.macos-arm64"]
+checksum = "sha256:0df7affff21cd87ed298e6a3970ed08a1dd66a6efa676454ee5b091ad503badf"
+url = "https://github.com/zsh-users/zsh-autosuggestions/archive/refs/tags/v0.7.1.tar.gz"
+
+[[tools."http:zsh-completions"]]
+version = "0.36.0"
+backend = "http:zsh-completions"
+specifiers = ["latest"]
+
+[tools."http:zsh-completions".options]
+strip_components = "1"
+
+[tools."http:zsh-completions"."platforms.macos-arm64"]
+checksum = "sha256:5aa68be2999a7be2eb56de8e4acff8f3bba4a66b9acbb233752536857408fb2e"
+url = "https://github.com/zsh-users/zsh-completions/archive/refs/tags/0.36.0.tar.gz"
+
+[[tools."http:zsh-defer"]]
+version = "53a26e287fbbe2dcebb3aa1801546c6de32416fa"
+backend = "http:zsh-defer"
+specifiers = ["latest"]
+
+[tools."http:zsh-defer".options]
+strip_components = "1"
+
+[tools."http:zsh-defer"."platforms.macos-arm64"]
+checksum = "sha256:856083a4d624c4ae9e0bdcf692dd5fb7ec617734b433740271aaa6c8d2170f35"
+url = "https://github.com/romkatv/zsh-defer/archive/53a26e287fbbe2dcebb3aa1801546c6de32416fa.tar.gz"
+
+[[tools."http:zsh-syntax-highlighting"]]
+version = "0.8.0"
+backend = "http:zsh-syntax-highlighting"
+specifiers = ["latest"]
+
+[tools."http:zsh-syntax-highlighting".options]
+strip_components = "1"
+
+[tools."http:zsh-syntax-highlighting"."platforms.macos-arm64"]
+checksum = "sha256:5981c19ebaab027e356fe1ee5284f7a021b89d4405cc53dc84b476c3aee9cc32"
+url = "https://github.com/zsh-users/zsh-syntax-highlighting/archive/refs/tags/0.8.0.tar.gz"
 
 [[tools.lua]]
 version = "5.4.8"

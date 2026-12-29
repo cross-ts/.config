@@ -2,9 +2,40 @@
 #:tombi toml-version = "v1.1.0"
 #:tombi schema.strict = true
 
-[bootstrap.repos]
-"{{ xdg_data_home }}/zsh/plugins/zsh-defer" = { url = "https://github.com/romkatv/zsh-defer.git" }
-"{{ xdg_data_home }}/zsh/plugins/zsh-abbr" = { url = "https://github.com/olets/zsh-abbr.git", submodules = true }
-"{{ xdg_data_home }}/zsh/plugins/zsh-autosuggestions" = { url = "https://github.com/zsh-users/zsh-autosuggestions.git" }
-"{{ xdg_data_home }}/zsh/plugins/zsh-completions" = { url = "https://github.com/zsh-users/zsh-completions.git" }
-"{{ xdg_data_home }}/zsh/plugins/zsh-syntax-highlighting" = { url = "https://github.com/zsh-users/zsh-syntax-highlighting.git" }
+[tools."github:olets/zsh-abbr"]
+version = "latest"
+bin_path = ".mise-bins"
+asset_pattern = "v*-2.tar.gz"
+strip_components = 1
+
+[tools."http:zsh-autosuggestions"]
+version = "latest"
+bin_path = ".mise-bins"
+url = "https://github.com/zsh-users/zsh-autosuggestions/archive/refs/tags/v{{ version }}.tar.gz"
+version_list_url = "https://api.github.com/repos/zsh-users/zsh-autosuggestions/tags"
+strip_components = 1
+version_order = "semver"
+
+[tools."http:zsh-completions"]
+version = "latest"
+bin_path = ".mise-bins"
+url = "https://github.com/zsh-users/zsh-completions/archive/refs/tags/{{ version }}.tar.gz"
+version_list_url = "https://api.github.com/repos/zsh-users/zsh-completions/tags"
+strip_components = 1
+version_order = "semver"
+
+[tools."http:zsh-syntax-highlighting"]
+version = "latest"
+bin_path = ".mise-bins"
+url = "https://github.com/zsh-users/zsh-syntax-highlighting/archive/refs/tags/{{ version }}.tar.gz"
+version_list_url = "https://api.github.com/repos/zsh-users/zsh-syntax-highlighting/tags"
+strip_components = 1
+version_order = "semver"
+
+[tools."http:zsh-defer"]
+version = "latest"
+bin_path = ".mise-bins"
+url = "https://github.com/romkatv/zsh-defer/archive/{{ version }}.tar.gz"
+version_list_url = "https://api.github.com/repos/romkatv/zsh-defer/commits?per_page=1"
+version_json_path = ".[].sha"
+strip_components = 1

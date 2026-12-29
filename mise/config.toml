@@ -37,6 +37,7 @@ dir = "{{ xdg_config_home }}/mise/packages"
 run = [
   "mise upgrade --global --bump",
   "mise lock --global",
+  "mise install --locked",
   "mise deps upgrade uv --minimum-release-age 7d",
   "mise run bootstrap",
 ]

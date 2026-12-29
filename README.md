@@ -36,9 +36,8 @@ To update installed packages and Zsh plugins:
 ```sh
 brew upgrade
 mise run upgrade
-mise bootstrap repos update
 ```
 
 Declare shared Python libraries in [pyproject.toml](mise/packages/pyproject.toml).
-`mise run upgrade` updates global tools and Python dependencies.
+`mise run upgrade` updates global tools, Zsh plugins and Python dependencies.
 Commit `mise/mise.lock`, `mise/locks/` and `mise/packages/uv.lock` together.
