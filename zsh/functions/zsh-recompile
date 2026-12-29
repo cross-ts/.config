@@ -1,0 +1,7 @@
+#!/usr/bin/env zsh
+
+# 起動時に読み込む script を再 compile する
+local src
+for src in ${ZDOTDIR}/.zshrc ${ZDOTDIR}/modules/*.zsh(N.) ${ZCACHEDIR}/starship.zsh(N.); do
+  [[ ! -f ${src}.zwc || ${src} -nt ${src}.zwc ]] && zcompile ${src}
+done

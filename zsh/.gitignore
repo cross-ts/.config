@@ -2,4 +2,4 @@
 .zcompdump
 .zsh_sessions
 .zsh_history
-.zshrc.zwc
+*.zwc

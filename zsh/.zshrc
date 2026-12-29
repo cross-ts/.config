@@ -63,12 +63,7 @@ fi
 source "${STARSHIP_CACHE}"
 unset STARSHIP_CACHE
 
-ZSHRC="${(%):-%x}"
-if [[ ${ZSHRC} -nt ${ZSHRC}.zwc ]]; then
-  zcompile ${ZSHRC}
-  log.info "Recompiled ${ZSHRC}"
-fi
-unset ZSHRC
+zsh-defer -c 'zsh-recompile'
 
 if [[ ${DOTFILES_DEBUG} == "on" ]]; then
   zprof
